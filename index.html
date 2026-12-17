@@ -119,7 +119,7 @@
                 <a href="#about" class="nav-link">About Us</a>
                 <a href="#services" class="nav-link">Services</a>
                 <a href="#why-us" class="nav-link">Why Us</a>
-                <a href="#contact" class="nav-link">Contact</a>
+                <a href="contact.html" class="nav-link">Contact</a>
             </nav>
             <a href="tel:9370925891" class="nav-call-btn">
                 <span class="call-icon">📞</span> +91 9370925891
@@ -348,7 +348,7 @@
                         <span>📍</span>
                     </div>
                     <h3>Visit Us</h3>
-                    <p><strong>ChipLevel Solution</strong><br>Shop No: 0214 Water's Square Mall,<br>Dp Road, Vishal Nagar, Pimple Nilakh,<br>411027 Pimpri Chinchwad, Pune.<br></p>
+                    <p><strong>ChipLevel Solution</strong><br>Shop No: 0214 Water's Square Mall,<br>Dp Road, Vishal Nagar, Pimple Nilakh,<br>411027 Pimpri Chinchwad, Pune.<br><strong>Working Hours:</strong> Mon-Sat, 10 AM - 8 PM</p>
                 </div>
             </div>
             
@@ -450,7 +450,7 @@
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#services">Services</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                     <li><a href="#terms">Terms &amp; Conditions</a></li>
                     <li><a href="privacy.html">Privacy Policy</a></li>
                 </ul>
@@ -502,37 +502,6 @@
 
                 <h3 style="color: #111827; margin-top: 1rem; margin-bottom: 0.5rem;">5. Independent Provider Status</h3>
                 <p>ChipLevel Solution is an independent local re-pair center and is not an authorized service center for any laptop manufacturer or brand.</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===== CONTACT MODAL POPUP ===== -->
-    <div class="modal-overlay" id="contactModal">
-        <div class="modal-content">
-            <button class="modal-close" id="closeContactModal" aria-label="Close Modal">&times;</button>
-            <h2 style="margin-bottom: 0.5rem; color: #111827;">Contact Us</h2>
-            <p style="color: #6b7280; font-size: 0.95rem; margin-bottom: 1.5rem;">Doorstep service available in Pune. Call or WhatsApp for booking.</p>
-            <div style="color: #4b5563; font-size: 0.95rem; line-height: 1.7; display: grid; gap: 1rem;">
-                <div style="background: #f9fafb; padding: 1rem 1.25rem; border-radius: 8px; border: 1px solid #e5e7eb;">
-                    <h3 style="color: #111827; margin-bottom: 0.25rem; font-size: 1.05rem;">📞 Call Us</h3>
-                    <p style="margin: 0;"><a href="tel:9370925891" style="color: #10b981; font-weight: 600; text-decoration: none;">+91 9370925891</a></p>
-                </div>
-                <div style="background: #f9fafb; padding: 1rem 1.25rem; border-radius: 8px; border: 1px solid #e5e7eb;">
-                    <h3 style="color: #111827; margin-bottom: 0.25rem; font-size: 1.05rem;">✉️ Email Us</h3>
-                    <p style="margin: 0;"><a href="mailto:chiplevelsolution004@gmail.com" style="color: #10b981; font-weight: 600; text-decoration: none;">chiplevelsolution004@gmail.com</a></p>
-                </div>
-                <div style="background: #f9fafb; padding: 1rem 1.25rem; border-radius: 8px; border: 1px solid #e5e7eb;">
-                    <h3 style="color: #111827; margin-bottom: 0.25rem; font-size: 1.05rem;">💬 WhatsApp</h3>
-                    <p style="margin: 0;"><a href="https://wa.me/919370925891?text=Hello%20ChipLevel%20Solution,%20I%20need%20help%20with%20my%20laptop." target="_blank" rel="noopener noreferrer" style="color: #10b981; font-weight: 600; text-decoration: none;">Chat on WhatsApp (+91 9370925891)</a></p>
-                </div>
-                <div style="background: #f9fafb; padding: 1rem 1.25rem; border-radius: 8px; border: 1px solid #e5e7eb;">
-                    <h3 style="color: #111827; margin-bottom: 0.25rem; font-size: 1.05rem;">📍 Visit Us</h3>
-                    <p style="margin: 0;"><strong>ChipLevel Solution</strong><br>
-                    Shop No: 0214 Water's Square Mall,<br>
-                    Dp Road, Vishal Nagar, Pimple Nilakh,<br>
-                    411027 Pimpri Chinchwad, Pune.<br>
-                    <strong>Working Hours:</strong> Mon-Sat, 10 AM - 8 PM</p>
-                </div>
             </div>
         </div>
     </div>
@@ -593,33 +562,9 @@
             });
         }
 
-        const contactLinks = document.querySelectorAll('a[href="#contact"]');
-        const contactModal = document.getElementById('contactModal');
-        const closeContactModal = document.getElementById('closeContactModal');
-
-        if (contactLinks.length && contactModal) {
-            contactLinks.forEach(function(link) {
-                link.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    contactModal.style.display = 'flex';
-                });
-            });
-        }
-        if (closeContactModal && contactModal) {
-            closeContactModal.addEventListener('click', function() {
-                contactModal.style.display = 'none';
-            });
-            window.addEventListener('click', function(e) {
-                if (e.target === contactModal) {
-                    contactModal.style.display = 'none';
-                }
-            });
-        }
-
         window.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') {
                 if (termsModal) termsModal.style.display = 'none';
-                if (contactModal) contactModal.style.display = 'none';
             }
         });
     </script>
